@@ -15,8 +15,5 @@
       "src": "/(.*)",
       "dest": "/"
     }
-  ],
-  "env": {
-    "HUGGINGFACE_API_KEY": "@huggingface_api_key"
-  }
+  ]
 }
